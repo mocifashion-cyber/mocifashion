@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>老向的个人空间 | 欢迎光临</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Source+Code+Pro:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">老向<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">你好，我是<span class="highlight">老向</span></h1>
+                <p class="hero-subtitle">开发者 · 探索者 · 终身学习者</p>
+                <p class="hero-description">欢迎来到我的数字空间，这里记录着我的项目、思考和成长历程。</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">查看项目</a>
+                    <a href="#contact" class="btn btn-secondary">联系我</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="window-title">terminal</span>
+                    </div>
+                    <div class="window-content">
+                        <pre><code class="language-bash">$ whoami
+老向
+
+$ location
+北京，中国
+
+$ interests
+编程、技术、设计、音乐
+
+$ status
+🚀 正在创造有趣的东西...</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">关于<span class="highlight">我</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>我是老向，一个对技术充满热情的人。喜欢探索新事物，解决有趣的问题，并在数字世界中创造价值。</p>
+                    <p>我相信技术应该服务于人，让生活更美好。无论是开发实用的工具，还是设计优雅的界面，我都享受这个过程。</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">年经验</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">项目完成</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">杯咖啡</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="avatar-placeholder">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">我的<span class="highlight">项目</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="project-title">AI助手小向</h3>
+                    <p class="project-description">一个智能助手，能帮你处理各种任务，从文件管理到信息搜索。</p>
+                    <div class="project-tags">
+                        <span class="tag">AI</span>
+                        <span class="tag">自动化</span>
+                        <span class="tag">工具</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="project-title">数据可视化平台</h3>
+                    <p class="project-description">将复杂数据转化为直观的图表，帮助决策者更好地理解信息。</p>
+                    <div class="project-tags">
+                        <span class="tag">数据</span>
+                        <span class="tag">可视化</span>
+                        <span class="tag">React</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="project-title">智能家居控制</h3>
+                    <p class="project-description">通过手机应用控制家中的智能设备，让生活更便捷。</p>
+                    <div class="project-tags">
+                        <span class="tag">IoT</span>
+                        <span class="tag">移动端</span>
+                        <span class="tag">自动化</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">技术<span class="highlight">栈</span></h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">前端</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">HTML/CSS</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">React</span>
+                        <span class="skill-item">Vue.js</span>
+                        <span class="skill-item">TypeScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">后端</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Node.js</span>
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">Go</span>
+                        <span class="skill-item">MySQL</span>
+                        <span class="skill-item">MongoDB</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">工具</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Git</span>
+                        <span class="skill-item">Docker</span>
+                        <span class="skill-item">AWS</span>
+                        <span class="skill-item">Figma</span>
+                        <span class="skill-item">VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系 -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">保持<span class="highlight">联系</span></h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>如果你有有趣的想法，或者想聊聊技术、合作机会，欢迎联系我！</p>
+                    <div class="contact-methods">
+                        <a href="mailto:hello@example.com" class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@example.com</span>
+                        </a>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>北京，中国</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="你的名字" required>
+                        <input type="email" placeholder="邮箱地址" required>
+                        <textarea placeholder="你想说些什么..." rows="4" required></textarea>
+                        <button type="submit" class="btn btn-primary">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 老向的个人空间. 由小向精心制作 😄</p>
+            <p class="footer-note">"代码如诗，逻辑如歌"</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
